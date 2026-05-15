@@ -1,0 +1,16 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "deployer": "0x85fE8A15BDaAA810DBbCD5A87B33e30b2C61fb8E",
+  "timestamp": "2026-05-15T17:26:12.065Z",
+  "contracts": {
+    "ReputationSystem": "0x79658a20792F82FB0b619163DB184AfD1647C583",
+    "WorldCupBetting": "0x7dC3C056cCA098C2F4ccdAE2DDC7e1F5ca061883",
+    "MockUSDC": "0x889288fd682B09ACb0F37a953321B12157425e2b"
+  },
+  "etherscan": {
+    "ReputationSystem": "https://sepolia.etherscan.io/address/0x79658a20792F82FB0b619163DB184AfD1647C583",
+    "WorldCupBetting": "https://sepolia.etherscan.io/address/0x7dC3C056cCA098C2F4ccdAE2DDC7e1F5ca061883",
+    "MockUSDC": "https://sepolia.etherscan.io/address/0x889288fd682B09ACb0F37a953321B12157425e2b"
+  }
+}
